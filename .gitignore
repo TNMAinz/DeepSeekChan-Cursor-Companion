@@ -1,0 +1,12 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+.model-src/
+artifacts/
+.freebuff/
+/DeepSeekChan Cursor_1.0.0_x64_en-US.wxs
+/down-nocursor.png
+*.log
+.DS_Store
+Thumbs.db

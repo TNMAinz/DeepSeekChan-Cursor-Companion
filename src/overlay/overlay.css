@@ -1,0 +1,219 @@
+:root {
+  background: transparent !important;
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent !important;
+  pointer-events: none !important;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  position: fixed;
+  inset: 0;
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+#stage-host {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: transparent !important;
+  pointer-events: none !important;
+}
+
+.stage {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 420px;
+  height: 420px;
+  display: block;
+  background: transparent !important;
+  outline: none;
+  will-change: transform;
+  transform: translate3d(-9999px, -9999px, 0);
+  pointer-events: none !important;
+}
+
+/* Uppies speech bubble and happy heart: laid out in overlay-local CSS pixels
+   from the projected crown point, never mirrored, always click-through. */
+.uppies-layer {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none !important;
+  z-index: 4;
+}
+
+.uppies-cloud,
+.uppies-heart {
+  position: absolute;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  pointer-events: none !important;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.13s ease,
+    transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1),
+    visibility 0s linear 0.13s;
+  will-change: transform, opacity;
+}
+
+.uppies-cloud {
+  transform: translate3d(0, 5px, 0) scale(0.94);
+  transform-origin: 50% 100%;
+}
+
+.uppies-cloud.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  transition-delay: 0s;
+  animation: uppies-cloud-float 1.5s ease-in-out infinite;
+}
+
+.uppies-heart {
+  transform: scale(0.55);
+  transform-origin: 50% 60%;
+}
+
+.uppies-heart.is-visible {
+  visibility: visible;
+  opacity: 1;
+  transform: scale(1);
+  transition-delay: 0s;
+  animation: uppies-heart-pop 0.34s cubic-bezier(0.2, 1.25, 0.35, 1);
+}
+
+@keyframes uppies-cloud-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -3px, 0) scale(1.015);
+  }
+}
+
+@keyframes uppies-heart-pop {
+  0% {
+    transform: scale(0.55);
+  }
+  65% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.is-reduced-motion .uppies-cloud,
+.is-reduced-motion .uppies-heart {
+  transition: none;
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uppies-cloud,
+  .uppies-heart {
+    transition: none;
+    animation: none !important;
+  }
+}
+
+.loader {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px 9px 12px;
+  border-radius: 999px;
+  background: rgba(6, 18, 38, 0.9);
+  border: 1px solid rgba(98, 220, 255, 0.36);
+  box-shadow:
+    0 10px 32px rgba(0, 0, 0, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  color: #d8f6ff;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none !important;
+  transform: translate(-50%, -50%) translateY(6px) scale(0.97);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+  will-change: transform, opacity;
+}
+
+.loader.is-visible {
+  opacity: 1;
+  transform: translate(-50%, -50%) translateY(0) scale(1);
+}
+
+.loader.is-error {
+  border-color: rgba(255, 170, 120, 0.5);
+  color: #ffe2d2;
+}
+
+.loader-orb {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #e8fdff, #4bd4ff 55%, #1f7fe0 100%);
+  box-shadow: 0 0 12px rgba(74, 210, 255, 0.8);
+}
+
+/* Only animate while the pill is actually visible: an always-running keyframe
+   animation keeps WebView2's compositor busy even when the overlay is idle. */
+.loader.is-visible .loader-orb {
+  animation: loader-orb 1.3s ease-in-out infinite;
+}
+
+.loader.is-error .loader-orb {
+  animation: none;
+  background: radial-gradient(circle at 35% 30%, #fff2e8, #ffab73 55%, #d55c35 100%);
+  box-shadow: 0 0 12px rgba(255, 150, 100, 0.6);
+}
+
+@keyframes loader-orb {
+  0%,
+  100% {
+    transform: scale(0.82);
+    opacity: 0.65;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader.is-visible .loader-orb {
+    animation: none;
+  }
+  .loader {
+    transition: none;
+  }
+}

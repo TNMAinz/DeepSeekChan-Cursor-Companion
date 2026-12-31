@@ -1,0 +1,46 @@
+[package]
+name = "deepseekchan-cursor"
+version = "1.0.0"
+description = "An unofficial fan-made 3D DeepSeek-chan desktop cursor companion."
+authors = ["DeepSeekChan Cursor contributors"]
+license = "MIT"
+repository = "https://github.com/banipest/deepseek-chan-3d"
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "deepseekchan_cursor_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-autostart = "2"
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-single-instance = "2"
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Gdi",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Threading",
+  "Win32_UI_HiDpi",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_Shell",
+  "Win32_UI_WindowsAndMessaging",
+] }
+# Same versions Tauri 2.13 links against (see tauri-runtime-wry), used for the
+# WebView2 memory-target hint on hidden webviews.
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39"
+windows = "0.62"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

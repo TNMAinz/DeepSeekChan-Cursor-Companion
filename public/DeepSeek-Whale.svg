@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="24" viewBox="0 0 144 108" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Blue apron whale with three water droplets</title>
+  <defs>
+    <linearGradient id="ocean" x1="78" y1="34" x2="92" y2="103" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#689DFB"/>
+      <stop offset=".47" stop-color="#507FEE"/>
+      <stop offset="1" stop-color="#375FD1"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="111" y1="71" x2="117" y2="101" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2FAFF"/>
+      <stop offset="1" stop-color="#BCCFFE"/>
+    </linearGradient>
+    <linearGradient id="fin" x1="64" y1="85" x2="77" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#82B6FF"/>
+      <stop offset=".78" stop-color="#4A7CEB"/>
+      <stop offset="1" stop-color="#3555C9"/>
+    </linearGradient>
+    <linearGradient id="spray" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#94E5FF"/>
+      <stop offset="1" stop-color="#4296F6"/>
+    </linearGradient>
+    <path id="body" d="M26.8 49C22.6 40.7 16 44.8 11.1 37.3C8.5 33.3 3.1 41.5 3.2 47.7C3.3 56.2 9.6 60.1 17.3 62.1C21 63.1 21.5 64.1 22.1 68.3C25.5 90.4 50.5 101.5 79.5 101.5C105.5 101.5 132.2 91.1 138.9 71.2C145.8 50.5 127.9 36.3 100 36.3C77.5 36.3 66.1 46.1 55.9 59.2C47.7 69.8 35.8 68.8 31.6 62.3C29.7 59.3 31.4 58.7 35.5 57.9C47.2 55.6 49.6 46.4 45.6 39.4C44.2 37 42.7 36.9 41.2 38.8C37.6 43.3 30.8 41.1 26.8 49Z"/>
+    <clipPath id="mask"><use href="#body"/></clipPath>
+  </defs>
+  <g fill="url(#spray)" stroke="#214AAA" stroke-linejoin="round" stroke-width="2.9">
+    <path d="M87.8 26.8C86.3 20.5 79.6 15.7 79.6 10.5C79.6 -0.2 95.9 -0.2 95.9 10.5C95.9 16.3 90.2 20.8 87.8 26.8Z"/>
+    <path d="M79.7 31.5C72.7 26.1 68.8 30.2 65.1 27.5C60.5 24.1 63.3 16.9 69.2 17.3C74.6 17.6 78.8 24.1 79.7 31.5Z"/>
+    <path d="M96.2 30.8C97.8 22.6 102.7 16.8 108.6 17.2C114.9 17.6 115.2 26.5 109.4 27.2C105 27.7 101.8 26.1 96.2 30.8Z"/>
+  </g>
+  <path fill="#EAFBFF" d="M90 5.1C93.9 5.5 94.8 11.8 92 11.7C89.4 11.5 87 4.9 90 5.1ZM69.4 19.8C72.6 19.8 75 24 72.3 24C69.1 23.5 66.5 19.9 69.4 19.8ZM106.8 19.6C110.1 18.7 112.3 22.8 109.8 23.4C107.5 24.1 104.3 20.2 106.8 19.6Z"/>
+  <use href="#body" fill="url(#ocean)"/>
+  <g clip-path="url(#mask)">
+    <path fill="#2446BE" opacity=".42" d="M9.9 36C3.7 51.4 16.3 55.8 23 58C29 60.1 22.4 66.6 38.6 78.4C49.4 86.2 67.2 86.3 81.8 81L85.8 109H5L0 29Z"/>
+    <path fill="#2B4BC1" opacity=".38" d="M44 37C48.7 54.7 24.2 51.2 30.2 60.9L43.2 61L53 46Z"/>
+    <path fill="#B8D6FF" opacity=".56" d="M74 42C106.5 24 140.2 44 140.1 62.5C132.9 49.6 130.9 53 132.6 55.6C133.2 60.4 106.4 49.8 108.3 45C109.1 42.9 112.3 42 115.3 42C103.1 38.4 85.6 38.2 74 42Z"/>
+    <path fill="#F5FDFF" d="M117.7 42.9C123.4 42.9 130.1 48.5 128.1 50.4C126.2 52.5 113.3 44.3 117.7 42.9Z"/>
+    <path fill="url(#belly)" stroke="#193E9F" stroke-width="2.9" d="M40 92.8C60 100 81 94.2 101.9 82.2C118.3 72.8 134.3 65.7 139.7 73.6L136 99L84 108H40Z"/>
+  </g>
+  <use href="#body" fill="none" stroke="#18388F" stroke-width="3.5" stroke-linejoin="round"/>
+  <path fill="url(#fin)" d="M81.8 78.1C68.9 78.3 58.6 87.1 54.9 100.8C53.8 105.2 57.9 105.6 63.8 104C74.6 101 81.5 92.7 83.7 82.5Z"/>
+  <path fill="#19398F" d="M82.6 77.6C68.5 79.8 61 88 56.6 101.2C56 103.7 59.5 103.5 63.6 102.4C73.9 99.8 81 91.9 83.8 81.8C84.9 92.2 75.2 102.4 64.4 105.5C56 108 51.2 106 53.2 100.3C57.5 85.4 68.5 76.4 82.6 77.6Z"/>
+  <path fill="#102A74" d="M111.3 66C111.3 59 120.8 59 120.8 66C120.8 72.9 111.3 72.9 111.3 66Z"/>
+  <path fill="white" d="M115.8 63.6C115.8 61.2 119.2 61.7 119 64C118.6 66 115.8 65.6 115.8 63.6Z"/>
+</svg>

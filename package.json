@@ -1,0 +1,47 @@
+{
+  "name": "deepseekchan-cursor",
+  "private": true,
+  "version": "1.0.0",
+  "description": "An unofficial fan-made 3D DeepSeek-chan desktop cursor companion for Windows.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "icons": "node scripts/make-icons.mjs && node scripts/make-installer-art.mjs",
+    "installer-art": "node scripts/make-installer-art.mjs",
+    "verify:assets": "node scripts/verify-assets.mjs",
+    "verify:frontend": "node scripts/verify-frontend.mjs",
+    "verify:rust": "node scripts/verify-rust.mjs",
+    "verify:release": "node scripts/verify-release.mjs",
+    "verify:docs": "node scripts/verify-docs.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "globals": "^17.0.0",
+    "typescript": "~5.9.0",
+    "typescript-eslint": "^8.46.0",
+    "vite": "^7.1.0",
+    "vitest": "^4.0.0"
+  }
+}

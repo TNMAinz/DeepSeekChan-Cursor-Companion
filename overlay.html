@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>DeepSeek-chan Overlay</title>
+  </head>
+  <body>
+    <div id="stage-host" aria-hidden="true"></div>
+    <div id="uppies-layer" class="uppies-layer" aria-hidden="true">
+      <img id="uppies-cloud" class="uppies-cloud" alt="" draggable="false" decoding="async" />
+      <img id="uppies-heart" class="uppies-heart" alt="" draggable="false" decoding="async" />
+    </div>
+    <div id="loader" class="loader" aria-hidden="true" role="status" aria-live="polite">
+      <span class="loader-orb"></span>
+      <span id="loader-text">Waking DeepSeek-chan…</span>
+    </div>
+    <script type="module" src="/src/overlay/main.ts"></script>
+  </body>
+</html>

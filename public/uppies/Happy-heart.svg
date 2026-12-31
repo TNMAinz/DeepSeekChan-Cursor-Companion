@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 120 120" role="img">
+ <title>Happy heart</title>
+ <g transform="translate(60 60) rotate(-11) translate(-737 -220)">
+ <path d="M738 197 C706 154 663 196 698 235 Q713 250 733 264 Q761 245 774 232 C806 195 760 167 738 197Z" fill="#ff8ba0" stroke="#cf526f" stroke-width="6"/>
+ <path d="M696 207 Q698 192 714 191 M752 199 Q758 194 766 195" fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/>
+ <circle fill="white" cx="699" cy="218" r="3.7"/>
+ </g>
+</svg>

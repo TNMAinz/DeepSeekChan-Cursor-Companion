@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WixLocalization Culture="en-us" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  <!-- Required Tauri strings -->
+  <String Id="TauriLanguage">1033</String>
+  <String Id="TauriCodepage">1252</String>
+  <String Id="LaunchApp">Launch DeepSeekChan Cursor</String>
+  <String Id="DowngradeErrorMessage">A newer version of DeepSeekChan Cursor is already installed.</String>
+  <String Id="PathEnvVarFeature">Add the install location of the DeepSeekChan Cursor executable to the PATH system environment variable. This allows the DeepSeekChan Cursor executable to be called from any location.</String>
+  <String Id="InstallAppFeature">Installs DeepSeekChan Cursor.</String>
+
+  <!-- WixUI_InstallDir wording, matched to the deep-sea maid stationery companion -->
+  <String Id="WelcomeDlgTitle">{\WixUI_Font_Bigger}Welcome to DeepSeekChan Cursor</String>
+  <String Id="WelcomeDlgDescription">Your unofficial DeepSeek-chan desktop companion is ready to move in. She follows your cursor, reacts to clicks and scrolling, and naps when you leave her alone. Click Next to continue or Cancel to exit.</String>
+  <String Id="InstallDirDlgTitle">{\WixUI_Font_Title}Where should she live?</String>
+  <String Id="InstallDirDlgDescription">Click Next to use the default folder, or Change to pick another spot.</String>
+  <String Id="InstallDirDlgFolderLabel">Install DeepSeekChan Cursor to:</String>
+  <String Id="InstallDirDlgChange">&amp;Change...</String>
+  <String Id="ExitDialogTitle">{\WixUI_Font_Bigger}DeepSeekChan Cursor setup is complete</String>
+  <String Id="ExitDialogDescription">Click Finish to close the wizard. Keep Launch DeepSeekChan Cursor checked to start her now, and find her in the system tray whenever you need her.</String>
+  <String Id="MaintenanceWelcomeDlgTitle">{\WixUI_Font_Bigger}DeepSeekChan Cursor is already here</String>
+  <String Id="MaintenanceWelcomeDlgDescription">Windows Installer can repair or remove your desktop companion. Click Next to continue or Cancel to exit.</String>
+</WixLocalization>
